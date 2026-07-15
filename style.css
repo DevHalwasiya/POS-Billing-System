@@ -1,0 +1,10 @@
+#mainheading {
+
+    text-align: center;
+    margin-bottom: 20px;
+    color:blue;
+}
+.product-group{
+    display:flex;
+    gap:10px;
+}
